@@ -31,11 +31,13 @@ A dreamy Cortis-inspired dark theme for Visual Studio Code, built around soft pa
 5. Select **Cortis Pastel Green Theme**.
 
 ## Links
-Not published yet.
+https://github.com/vidella/cortis-vscode-theme
 
-## Credits
+
+## Credits and disclaimer
 
 Created by **@tipandtale**.
 
-This is an unofficial fan-made theme inspired by Cortis and is not affiliated with or endorsed by Cortis, HYBE, or BigHit Music.
-# cortis-vscode-theme
+This is an unofficial, non-commercial fan-made theme inspired by CORTIS. It is not affiliated with, sponsored by, or endorsed by CORTIS, BIGHIT MUSIC, or HYBE.
+
+The CORTIS name, logo, and images belong to their respective owners. I do not claim any ownership of them.
