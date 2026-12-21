@@ -2,7 +2,7 @@
 
 A dreamy Cortis-inspired dark theme for Visual Studio Code, built around soft pastel green, sage, mauve, and butter-yellow accents.
 
-![Cortis Pastel Green Theme Preview](images/preview.png)
+![Cortis Pastel Green Theme Preview](https://github.com/vidella/cortis-vscode-theme/blob/main/images/preview.png?raw=true)
 
 ## Features
 
