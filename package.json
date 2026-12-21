@@ -1,0 +1,32 @@
+{
+"name": "Cortis-pastel-green-tipandtale",
+"displayName": "Cortis Pastel Green Dark Theme",
+"description": "A dreamy Cortis-inspired dark VS Code theme with pastel green, sage, soft mauve, and butter-yellow accents.",
+"version": "0.0.1",
+"publisher": "tipandtale",
+	"icon": "images/icon.png",
+	"engines": {
+		"vscode": "^1.80.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/vidella/cortis-vscode-theme.git"
+	},
+	"homepage": "https://github.com/vidella/cortis-vscode-theme",
+	"bugs": {
+		"url": "https://github.com/vidella/cortis-vscode-theme/issues"
+	},
+	"license": "MIT",
+	"contributes": {
+		"themes": [
+			{
+				"label": "Cortis Pastel Green Theme",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Cortis Pastel Green-color-theme.json"
+			}
+		]
+	}
+}
